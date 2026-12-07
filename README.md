@@ -80,7 +80,7 @@ Folder: [`Titanic - Machine Learning from Disaster`](Titanic%20-%20Machine%20Lea
   - **HistGradientBoostingClassifier** + `GridSearchCV` for a stronger non-linear model,
   - creation of a valid `submission.csv` for Kaggle and a public score around **0.75**.
 
-This project connects textbook theory to a complete ML workflow on real tabular data. Write-up and leaderboard result only — the notebook is not currently in this repository.
+This project connects textbook theory to a complete ML workflow on real tabular data.
 
 ---
 
